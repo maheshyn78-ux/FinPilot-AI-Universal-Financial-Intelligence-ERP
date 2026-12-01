@@ -1,0 +1,6 @@
+HDFC Bank Statement
+Account Number: XXXX4321
+Opening Balance: 50000.00
+Date,Narration,Debit,Credit,Closing Balance
+2026-11-01,NEFT-CR-CLIENT FEE,,40000.00,90000.00
+2026-11-02,OFFICE RENT,15000.00,,75000.00

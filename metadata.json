@@ -1,0 +1,8 @@
+{
+  "name": "FinPilot AI",
+  "description": "Universal Financial Intelligence & Double-Entry Accounting ERP Platform — upload any financial document, extract and validate transactions, generate statutory reports, and export anywhere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
